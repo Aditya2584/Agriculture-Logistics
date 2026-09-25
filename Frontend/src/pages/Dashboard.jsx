@@ -245,7 +245,7 @@ export function Dashboard() {
       </div>
 
       {/* Geographic Logistics Map Overview */}
-      <Card>
+      {/* <Card>
         <CardHeader>
           <div>
             <CardTitle>
@@ -271,7 +271,7 @@ export function Dashboard() {
             height="380px"
           />
         </CardContent>
-      </Card>
+      </Card> */}
 
       {/* Two Column Grid: Priority Queue + Fleet Status */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
